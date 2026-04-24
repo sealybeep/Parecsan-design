@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{E40371A3-F62F-4A5D-8ABE-2FD4B3690929}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>design</RootNamespace>
+    <AssemblyName>design</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Guna.UI2, Version=2.0.4.7, Culture=neutral, PublicKeyToken=8b9d14aa5142e261, processorArchitecture=MSIL">
+      <HintPath>..\packages\Guna.UI2.WinForms.2.0.4.7\lib\net472\Guna.UI2.dll</HintPath>
+    </Reference>
+    <Reference Include="MaterialDesignColors, Version=5.3.1.0, Culture=neutral, PublicKeyToken=df2a72020bd7962a, processorArchitecture=MSIL">
+      <HintPath>..\packages\MaterialDesignColors.5.3.1\lib\net462\MaterialDesignColors.dll</HintPath>
+    </Reference>
+    <Reference Include="MaterialDesignThemes.Wpf, Version=5.3.1.0, Culture=neutral, PublicKeyToken=df2a72020bd7962a, processorArchitecture=MSIL">
+      <HintPath>..\packages\MaterialDesignThemes.5.3.1\lib\net462\MaterialDesignThemes.Wpf.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.VisualStudio.LiveShare, Version=1.1.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.VisualStudio.LiveShare.1.1.57\lib\net461\Microsoft.VisualStudio.LiveShare.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Xaml.Behaviors, Version=1.1.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Xaml.Behaviors.Wpf.1.1.77\lib\net462\Microsoft.Xaml.Behaviors.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.Licensing, Version=33.2462.3.0, Culture=neutral, PublicKeyToken=632609b4d040f6b4, processorArchitecture=MSIL">
+      <HintPath>..\packages\Syncfusion.Licensing.33.2.3\lib\net462\Syncfusion.Licensing.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.CodeDom, Version=9.0.0.4, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.CodeDom.9.0.4\lib\net462\System.CodeDom.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.Composition" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.IO, Version=4.1.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.IO.4.3.0\lib\net462\System.IO.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Management" />
+    <Reference Include="System.Net.Http, Version=4.1.1.3, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Net.Http.4.3.4\lib\net46\System.Net.Http.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Runtime, Version=4.1.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.4.3.0\lib\net462\System.Runtime.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Algorithms, Version=4.2.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.Cryptography.Algorithms.4.3.0\lib\net463\System.Security.Cryptography.Algorithms.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Encoding, Version=4.0.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.Cryptography.Encoding.4.3.0\lib\net46\System.Security.Cryptography.Encoding.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Primitives, Version=4.0.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.Cryptography.Primitives.4.3.0\lib\net46\System.Security.Cryptography.Primitives.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.X509Certificates, Version=4.1.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.Cryptography.X509Certificates.4.3.0\lib\net461\System.Security.Cryptography.X509Certificates.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="dashboard1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="dashboard1.Designer.cs">
+      <DependentUpon>dashboard1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="dashboard2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="dashboard2.Designer.cs">
+      <DependentUpon>dashboard2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form2.Designer.cs">
+      <DependentUpon>Form2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <None Include="Resources\weui--back-outlined.png" />
+    <None Include="Resources\weui--arrow-filled3.png" />
+    <None Include="Resources\weui--arrow-filled2.png" />
+    <None Include="Resources\weui--arrow-filled.png" />
+    <None Include="Resources\tabler--pencil-filled.png" />
+    <None Include="Resources\Pi7_prime--history.png" />
+    <None Include="Resources\Pi7_mdi--trash.png" />
+    <None Include="Resources\Pi7_material-symbols-light--add-rounded.png" />
+    <None Include="Resources\PaReCSaN1.png" />
+    <None Include="Resources\PaReCSaN.png" />
+    <None Include="Resources\mdi--trash.png" />
+    <None Include="Resources\mdi--hamburger-menu.png" />
+    <None Include="Resources\material-symbols-light--search.png" />
+    <None Include="Resources\material-symbols-light--add-rounded.png" />
+    <None Include="Resources\material-symbols-light--add.png" />
+    <None Include="Resources\ion--trash-outline.png" />
+    <None Include="Resources\ion--caret-back-sharp - Copy.png" />
+    <None Include="Resources\ion--caret-back-sharp - Copy %282%29.png" />
+    <None Include="Resources\image-removebg-preview.png" />
+    <None Include="Resources\image-removebg-preview %282%29.png" />
+    <None Include="Resources\image-removebg-preview %281%29.png" />
+    <None Include="Resources\LOGO1.png" />
+    <None Include="Resources\LOGO.png" />
+    <None Include="Resources\log in %281%29.png" />
+    <None Include="Resources\image-removebg-preview1.png" />
+    <None Include="Resources\log in %282%29.png" />
+    <None Include="Resources\ic--round-person-removebg-preview.png" />
+    <None Include="Resources\warm summer loading.png" />
+    <None Include="Resources\neutral summer.png" />
+    <None Include="Resources\warm winter.png" />
+    <None Include="Resources\neutral winter.png" />
+    <None Include="Resources\warm autumn.png" />
+    <None Include="Resources\neutral autumn.png" />
+    <None Include="Resources\loading bg.png" />
+    <EmbeddedResource Include="dashboard1.resx">
+      <DependentUpon>dashboard1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="dashboard2.resx">
+      <DependentUpon>dashboard2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form2.resx">
+      <DependentUpon>Form2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <None Include="Resources\cool winter.png" />
+    <None Include="Resources\cool summer loading.jpg" />
+    <None Include="Resources\cool autumn.png" />
+    <None Include="Resources\130-1303682_security-password-2-icon-password-icon-in-png-removebg-preview.png" />
+    <None Include="Resources\671480821_1866459317348085_8163125061669345717_n.png" />
+    <None Include="Resources\dashboard2.png" />
+    <None Include="Resources\dashboard1.png" />
+    <None Include="Resources\c3076b6ac2a4d7c7fc91f30006f49b27-removebg-preview.png" />
+    <None Include="Resources\8d0e91f7647ddd3a2c0d2fbfb6340d9d-removebg-preview.png" />
+    <None Include="Resources\184a1887fe56be19834229371cb1bbd4-removebg-preview.png" />
+    <None Include="Resources\bg rreal na.png" />
+    <Content Include="Resources\Doxent 400.otf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Dustrone.otf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <None Include="Resources\Frame 1.png" />
+    <None Include="Resources\fluent--spatula-spoon-32-regular.png.png" />
+    <Content Include="Resources\Genshin Impact DRIP FONT.ttf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <None Include="Resources\glass bg.png" />
+    <None Include="Resources\grommet-icons--database.png" />
+    <None Include="Resources\grommet-icons--database1.png" />
+    <Content Include="Resources\HY Wenhei %28zh-cn%29.ttf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <None Include="Resources\Noto\NotoSans-Bold.ttf" />
+    <None Include="Resources\Noto\NotoSans-BoldItalic.ttf" />
+    <None Include="Resources\Noto\NotoSans-Italic.ttf" />
+    <None Include="Resources\Noto\NotoSans-Regular.ttf" />
+    <None Include="Resources\Roboto\Roboto-Black.ttf" />
+    <None Include="Resources\Roboto\Roboto-BlackItalic.ttf" />
+    <None Include="Resources\Roboto\Roboto-Bold.ttf" />
+    <None Include="Resources\Roboto\Roboto-BoldItalic.ttf" />
+    <None Include="Resources\Roboto\Roboto-Italic.ttf" />
+    <None Include="Resources\Roboto\Roboto-Light.ttf" />
+    <None Include="Resources\Roboto\Roboto-LightItalic.ttf" />
+    <None Include="Resources\Roboto\Roboto-Medium.ttf" />
+    <None Include="Resources\Roboto\Roboto-MediumItalic.ttf" />
+    <None Include="Resources\Roboto\Roboto-Regular.ttf" />
+    <None Include="Resources\Roboto\Roboto-Thin.ttf" />
+    <None Include="Resources\Roboto\Roboto-ThinItalic.ttf" />
+    <None Include="Resources\Roboto\RobotoCondensed-Bold.ttf" />
+    <None Include="Resources\Roboto\RobotoCondensed-BoldItalic.ttf" />
+    <None Include="Resources\Roboto\RobotoCondensed-Italic.ttf" />
+    <None Include="Resources\Roboto\RobotoCondensed-Light.ttf" />
+    <None Include="Resources\Roboto\RobotoCondensed-LightItalic.ttf" />
+    <None Include="Resources\Roboto\RobotoCondensed-Regular.ttf" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <None Include="Resources\picture4.png" />
+    <None Include="Resources\picture3.png" />
+    <None Include="Resources\picture2.png" />
+    <None Include="Resources\picture1.png" />
+    <None Include="Resources\picture10.png" />
+    <None Include="Resources\picture9.png" />
+    <None Include="Resources\picture8.png" />
+    <None Include="Resources\picture7.png" />
+    <None Include="Resources\picture6.png" />
+    <None Include="Resources\picture5.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Import Project="..\packages\MaterialDesignThemes.5.3.1\build\MaterialDesignThemes.targets" Condition="Exists('..\packages\MaterialDesignThemes.5.3.1\build\MaterialDesignThemes.targets')" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\MaterialDesignThemes.5.3.1\build\MaterialDesignThemes.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\MaterialDesignThemes.5.3.1\build\MaterialDesignThemes.targets'))" />
+  </Target>
+</Project>
